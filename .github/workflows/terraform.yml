@@ -18,6 +18,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Echo test message
+        run: echo "Hello from Terraform CI/CD pipeline 🚀"
+
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
 
